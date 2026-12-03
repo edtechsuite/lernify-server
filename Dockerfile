@@ -1,4 +1,6 @@
-FROM node:lts-alpine
+FROM node:24-alpine
+
+RUN apk add --no-cache openssl postgresql-client
 
 ENV DATABASE_URL=
 ENV PROJECT_ID=
